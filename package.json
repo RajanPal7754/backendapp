@@ -1,0 +1,21 @@
+{
+  "name": "backendapp",
+  "version": "1.0.0",
+  "description": "a basic app to deploy",
+  "keywords": [
+    "backend",
+    "node"
+  ],
+  "license": "ISC",
+  "author": "Rajan pal",
+  "type": "commonjs",
+  "main": "main.js",
+  "scripts": {
+    "start": "node main.js"
+  },
+  "dependencies": {
+    "content-type": "^2.1.0",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1"
+  }
+}
